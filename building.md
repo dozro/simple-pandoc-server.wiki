@@ -2,6 +2,14 @@
 
 ## build using go-task
 
+### Requirements
+
+- having [Go Task](https://taskfile.dev/docs/installation) installed with version 3 or newer
+- having [Go](https://go.dev/dl/) installed with version 1.24 or newer
+- having [pandoc](https://pandoc.org/installing.html) installed
+
+### Guide
+
 Simply clone the Repo (newer then the merge of https://github.com/dozro/simple-pandoc-server/pull/4) and make sure you have Task installed.
 An installation guide can be found here: [Installation guide for go-task](https://taskfile.dev/docs/installation) 
 
